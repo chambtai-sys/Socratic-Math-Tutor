@@ -1,0 +1,8 @@
+{
+  "name": "Socratic Math Tutor",
+  "description": "A compassionate AI tutor that guides you through math problems step-by-step using deep reasoning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
